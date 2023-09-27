@@ -1,11 +1,11 @@
-# Lit Review Assignment POA 09/22/2023
+# POA 09/22/2023
 
 - Our group has decided to separate the project by source. Two members are finding two sources and one group member will find the final source. 
 - We will complete the reading for the assignment separately and then come together to format the final submission. 
 - We will locate our course primarily from Professor Singleton's research, and attempt to find more recent information as well. 
 - We have created two discussions for group contact information and for our selected sources.  
 
-# Lit Review Assignment 09/27/2023
+# 09/27/2023
 
 - Our group came together today to discuss our progress with the Lit Review Assignment. 
 - Initially we submitted our drafts into a specific [Discussion](https://github.com/ecn310/course-project-accidentsteam/discussions/5) and were able to separate and edit the work accordingly. 
