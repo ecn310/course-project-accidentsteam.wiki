@@ -1,4 +1,4 @@
-# POA 09/22/2023
+# 09/22/2023
 
 - Our group has decided to separate the project by source. Two members are finding two sources and one group member will find the final source. 
 - We will complete the reading for the assignment separately and then come together to format the final submission. 
