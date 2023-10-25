@@ -12,4 +12,7 @@
 - We then created a [md. file](https://github.com/ecn310/course-project-accidentsteam/blob/main/literaturereview.md) to consolidate all of the information. 
 
 # 10/04/2023
-- Today our group worked on a digram to highlight the different aspects of our lit review. We created a mermaid diagram based on one of our selected papers which is available on our the [exercises repo](https://github.com/ecn310/exercises/discussions/7).
+- Today our group worked on a diagram to highlight the different aspects of our lit review. We created a mermaid diagram based on one of our selected papers which is available on our the [exercises repo](https://github.com/ecn310/exercises/discussions/7).
+
+# 10/25/2023
+- Today our group submitted our hypothesis workshop with consolidated causal diagrams and guidance from Professor Singleton, which is linked [here](https://github.com/ecn310/exercises/discussions/11).
