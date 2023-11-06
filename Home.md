@@ -11,7 +11,7 @@ Welcome to the course-project-accidentsteam wiki!
 # Team One Drive 
 - Our team is keeping our data in a One Drive file because our data was too large to be uploaded to Github. 
 - A One drive file was created and shared with the group on October 25th, 2023.
-- [Link to One Drive](https://sumailsyr-my.sharepoint.com/:f:/r/personal/asrupert_syr_edu/Documents/[Accidents](https://sumailsyr-my.sharepoint.com/:f:/r/personal/asrupert_syr_edu/Documents/Accidents?csf=1&web=1&e=ZuFJGs)?csf=1&web=1&e=ZuFJGs)
+- [Link to One Drive](https://sumailsyr-my.sharepoint.com/:f:/g/personal/asrupert_syr_edu/EvKUeaZ5rhNCqB_eQSymqRYB_ObqP4NONRdl_b0Bz5yMHw)
 
 # Lit Review
 - The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) is under closed issues as of Nov 1st, 2023.  
