@@ -20,7 +20,7 @@ Welcome to the course-project-accidentsteam wiki!
 # Hypothesis Workshop 
 - Link to [Hypothesis Workshop Issue](https://github.com/ecn310/course-project-accidentsteam/issues/9) uploaded Nov 1st, 2023. 
 
-# Do- File 
+# Do-File 
 - Link to primary [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/AccidentsDoFile.do)
 - Link to the outlier's fix [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/datafix/dofile118.do)
 
