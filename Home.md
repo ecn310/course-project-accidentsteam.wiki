@@ -8,10 +8,11 @@ Welcome to the course-project-accidentsteam wiki!
 - The [Group Log](https://github.com/ecn310/course-project-accidentsteam/issues/7) was created on October 25th, 2023. 
 - The stream of consciousness will be highlighted using issues. 
 
-# Team One Drive 
+# Data: Team One Drive 
 - Our team is keeping our data in a One Drive file because our data was too large to be uploaded to Github. 
 - A One drive file was created and shared with the group on October 25th, 2023.
-- [Link to One Drive](https://sumailsyr-my.sharepoint.com/:f:/g/personal/asrupert_syr_edu/EvKUeaZ5rhNCqB_eQSymqRYB_ObqP4NONRdl_b0Bz5yMHw)
+- [One Drive](https://sumailsyr-my.sharepoint.com/:f:/g/personal/asrupert_syr_edu/EvKUeaZ5rhNCqB_eQSymqRYB_ObqP4NONRdl_b0Bz5yMHw)
+- [Data Dictionary](https://www.osha.gov/sites/default/files/ITA_Data_Dictionary.pdf)
 
 # Lit Review
 - The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) is under closed issues as of Nov 1st, 2023.  
