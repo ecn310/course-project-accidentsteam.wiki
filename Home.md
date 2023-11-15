@@ -28,6 +28,6 @@ Welcome to the course-project-accidentsteam wiki!
 # Data Fix 
 - **All updated November 15th, 2023.**
 - [Link to Outliers Fix](https://github.com/ecn310/course-project-accidentsteam/issues/11)
-- [Link to Data Research](https://github.com/ecn310/course-project-accidentsteam/issues/12)
+- [Link to Data Fix Research](https://github.com/ecn310/course-project-accidentsteam/issues/12)
 
 
