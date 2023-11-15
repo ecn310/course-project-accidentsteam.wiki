@@ -24,6 +24,7 @@ Welcome to the course-project-accidentsteam wiki!
 # Do-File 
 - Link to primary [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/AccidentsDoFile.do)
 - Link to the outlier's fix [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/datafix/dofile118.do)
+- Link to the Inj_Rate file [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/datafix/Inj_Rate.do)
 
 # Data Fix 
 - **All updated November 15th, 2023.**
