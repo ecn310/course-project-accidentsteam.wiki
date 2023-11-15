@@ -6,7 +6,7 @@ Welcome to the course-project-accidentsteam wiki!
 
 # Task Documentation
 - The [Group Log](https://github.com/ecn310/course-project-accidentsteam/issues/7) was created on October 25th, 2023. 
-- The stream of consciousness will be highlighted using issues. 
+- The stream of consciousness will be highlighted using issues which can be found [here](https://github.com/ecn310/course-project-accidentsteam/issues).
 
 # Data: Team One Drive 
 - Our team is keeping our data in a One Drive file because our data was too large to be uploaded to Github. 
