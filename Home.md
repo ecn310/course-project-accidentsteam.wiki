@@ -15,7 +15,7 @@ Welcome to the course-project-accidentsteam wiki!
 - [Data Dictionary](https://www.osha.gov/sites/default/files/ITA_Data_Dictionary.pdf)
 
 # Lit Review
-- The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) is under closed issues as of Nov 1st, 2023.  
+- The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) was under closed issues as of Nov 1st, 2023 and reopened on Nov 15th, 2023. 
 
 
 # Hypothesis Workshop 
