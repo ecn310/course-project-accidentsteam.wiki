@@ -24,5 +24,8 @@ Welcome to the course-project-accidentsteam wiki!
 # Do-File 
 - Link to primary [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/AccidentsDoFile.do)
 - Link to the outlier's fix [Do-File](https://github.com/ecn310/course-project-accidentsteam/blob/main/datafix/dofile118.do)
+# Data Fix 
+- [Link to Data Fix](https://github.com/ecn310/course-project-accidentsteam/issues/11)
+- [Link to Data Research](https://github.com/ecn310/course-project-accidentsteam/issues/12)
 
 
