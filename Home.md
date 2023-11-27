@@ -9,7 +9,7 @@ Welcome to the course-project-accidentsteam wiki!
 - The Group Log will recap the daily tasks we complete for our project but is not a discussion board. 
 - We will highlight all of our discussions, brain storms, and debates within the issues section of our Repo. New issues will be created for each new assignment. 
 - All completed issues will be under closed issues. 
-- The stream of consciousness will be highlighted using issues which can be found [here](https://github.com/ecn310/course-project-accidentsteam/issues).
+- The stream of consciousness can be found under [ISSUES](https://github.com/ecn310/course-project-accidentsteam/issues).
 
 # Data: Team One Drive 
 - Our team is keeping our data in a One Drive file because our data was too large to be uploaded to Github. 
