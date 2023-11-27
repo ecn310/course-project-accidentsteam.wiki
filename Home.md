@@ -4,8 +4,11 @@ Welcome to the course-project-accidentsteam wiki!
 
 - The [team contract](https://github.com/ecn310/course-project-accidentsteam/blob/main/team_contract.md) was completed on September 22nd, 2023. 
 
-# Task Documentation
+# Documentation
 - The [Group Log](https://github.com/ecn310/course-project-accidentsteam/issues/7) was created on October 25th, 2023. 
+- The Group Log will recap the daily tasks we complete for our project but is not a discussion board. 
+- We will highlight all of our discussions, brain storms, and debates within the issues section of our Repo. New issues will be created for each new assignment. 
+- All completed issues will be under closed issues. 
 - The stream of consciousness will be highlighted using issues which can be found [here](https://github.com/ecn310/course-project-accidentsteam/issues).
 
 # Data: Team One Drive 
