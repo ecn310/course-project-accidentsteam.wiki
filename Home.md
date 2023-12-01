@@ -17,6 +17,33 @@ Welcome to the course-project-accidentsteam wiki!
 - [One Drive](https://sumailsyr-my.sharepoint.com/:f:/g/personal/asrupert_syr_edu/EvKUeaZ5rhNCqB_eQSymqRYB_ObqP4NONRdl_b0Bz5yMHw)
 - [Data Dictionary](https://www.osha.gov/sites/default/files/ITA_Data_Dictionary.pdf)
 
+# Plan for Final Submission
+
+| Task | Target Date | Completed Date | Assignee | Notes |
+|---|---|---|---|---|
+| Submit whole package | Dec. 18 |   | Anna | Still need to decide where to host documentation |
+| Final proofread of report | Dec. 17 | | Anna | |
+| Final proofread of documentation | Dec. 17 | | Yuhan |  |
+| Final documentation testing by outsider | Dec. 16 | | Will | |
+| Edit report | Dec. 16 | | Will | |
+| Preliminary documentation testing by outsider | Dec. 15 | | Will will ask a friend | |
+| Documentation testing by insider | Dec. 14 | | Tomoyoshi | |
+| Revise report | Dec. 14 | | Anna | |
+| Finalize documentation for testing | Dec. 13 | | Will | |
+| Revise documentation | Dec. 12 | | Will | |
+| First draft of report | Dec. 11 | | Anna | |
+| Execute documentation plan  | Dec. 11 | | Will | |
+| Finalize abstract / intro | Dec. 10  | | Tomoyoshi | |
+| Finalize discussion / conclusion | Dec. 10  | | Anna & Yuhan | |
+| Finalize data section | Dec. 9  | | Anna & Yuhan | |
+| Finalize analysis section | Dec. 8  | | Anna & Yuhan | try to work it in class and discuss with group members |
+| Present in class for feedback | Dec. 8  | | Will | |
+| Finalize hypothesis/theory section | Dec. 7  | | Anna | |
+| Finalize lit review and references | Dec. 6  | | Tomoyoshi | |
+| Complete analysis | Dec. 5  | | Anna & Yuhan | one main plot & supplementary tables need to be done |
+| Fix Data | Dec. 4 | | Will | Fix data for annual employees data | 
+
+
 # Lit Review
 - The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) was under closed issues as of Nov 1st, 2023 and reopened on Nov 15th, 2023. 
 
