@@ -39,9 +39,9 @@ Welcome to the course-project-accidentsteam wiki!
 | Finalize analysis section | Dec. 8  | | Anna & Yuhan | try to work it in class and discuss with group members |
 | Present in class for feedback | Dec. 8  | | Will | |
 | Finalize hypothesis/theory section | Dec. 7  | | Anna | |
-| Finalize lit review and references | Dec. 6  | | Tomoyoshi | |
-| Complete analysis | Dec. 5  | | Anna & Yuhan | one main plot & supplementary tables need to be done |
-| Fix Data | Dec. 4 | | Will | Fix data for annual employees data | 
+| Finalize lit review and references | Dec. 6  |Dec 6| Tomoyoshi | |
+| Complete analysis | Dec. 5  | Dec 5 | Anna & Yuhan | one main plot & supplementary tables need to be done |
+| Fix Data | Dec. 4 |Nov 29| Will | Fix data for annual employees data | 
 
 
 # Lit Review
