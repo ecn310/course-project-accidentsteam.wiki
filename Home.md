@@ -43,6 +43,19 @@ Welcome to the course-project-accidentsteam wiki!
 | Complete analysis | Dec. 5  | Dec 5 | Anna & Yuhan | one main plot & supplementary tables need to be done |
 | Fix Data | Dec. 4 |Nov 29| Will | Fix data for annual employees data | 
 
+| Task | Completion Date | Person Responsible |
+| ---- | ------------ | --------|
+| Final Documentation | Dec 16| Will |
+| Peer Check | Dec 15 | Anna |
+| Fix Mistake | Dec 14 | Will |
+| Documentation Test| Dec 14 | Tomoyoshi|
+| Read.Me | Dec 13 | Will |
+| Fix and Add any Notes to Do.File | Dec 13/14| Anna|
+| All Step by Step Do-Files Are Organized | Dec 12|Yuhan|
+| Check Do-File| Dec 12 | Yuhan|
+| Final-Do.File | Dec 12| Anna|
+| Raw Data is not altered | In general |Will |
+
 
 # Lit Review
 - The [Lit Review Assignment](https://github.com/ecn310/course-project-accidentsteam/issues/8) was under closed issues as of Nov 1st, 2023 and reopened on Nov 15th, 2023. 
