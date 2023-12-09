@@ -43,18 +43,27 @@ Welcome to the course-project-accidentsteam wiki!
 | Complete analysis | Dec. 5  | Dec 5 | Anna & Yuhan | one main plot & supplementary tables need to be done |
 | Fix Data | Dec. 4 |Nov 29| Will | Fix data for annual employees data | 
 
+All of this will be on GitHub so we will need a public repo! 
+
+
 | Task | Completion Date | Person Responsible |
 | ---- | ------------ | --------|
 | Final Documentation | Dec 16| Will |
 | Peer Check | Dec 15 | Anna |
 | Fix Mistake | Dec 14 | Will |
 | Documentation Test| Dec 14 | Tomoyoshi|
-| Read.Me | Dec 13 | Will |
+| Output of Analysis| Dec 14| Yuhan|
+| Read.Me (Long) How we Documented the Data | Dec 13 | Will |
+| Read.Me Short| Dec 13| Anna |
+| Data Appendix | Dec 13| Yuhan |
 | Fix and Add any Notes to Do.File | Dec 13/14| Anna|
-| All Step by Step Do-Files Are Organized | Dec 12|Yuhan|
+| All Step by Step Do-Files Are Organized | Dec 12| Yuhan |
 | Check Do-File| Dec 12 | Yuhan|
-| Final-Do.File | Dec 12| Anna|
+| Master-Do.File | Dec 12| Anna|
 | Raw Data is not altered | In general |Will |
+
+
+“Read.Me (Long) How we Documented the Data“ - this will be either in a separate file or put in the data appendix based on its size. Our opinion as of now is that it will not be that long and can be put in the appendix.
 
 
 # Lit Review
