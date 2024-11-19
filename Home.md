@@ -45,8 +45,10 @@ Welcome to the course-project-accidentsteam wiki!
 | Complete analysis | Dec. 5  | Dec 5 | Anna & Yuhan | one main plot & supplementary tables need to be done |
 | Fix Data | Dec. 4 |Nov 29| Will | Fix data for annual employees data | 
 
-All of this will be on GitHub so we will need a public repo! 
 
+# Reproducibility Plan
+
+All of this will be on GitHub so we will need a public repo! 
 
 | Task | Completion Date | Person Responsible |
 | ---- | ------------ | --------|
